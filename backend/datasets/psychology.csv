@@ -1,0 +1,71 @@
+CGPA,Active Listening,Career Guidance Knowledge,Case Management,Child Psychology,Communication,Community Outreach,Counseling Skills,Data Analysis,Empathy,Employee Assessment,Human Behavior,Problem Solving,Psychological Assessment,Research Methodology,Interest_Clinical_Psychology,Interest_Counseling,Interest_Organizational_Psychology,Interest_School_Psychology,Career
+7.7,0,0,0,0,0,0,1,0,1,0,0,0,1,1,1,0,0,0,Clinical Psychologist
+6.4,0,0,0,0,1,0,1,0,1,1,0,0,1,1,1,0,0,0,Clinical Psychologist
+7.4,0,0,0,0,1,0,1,0,1,0,0,0,1,1,1,0,0,0,Clinical Psychologist
+7.6,0,0,0,0,0,0,1,0,0,0,1,0,0,1,1,0,0,0,Clinical Psychologist
+6.2,0,0,0,0,1,0,1,0,1,0,0,0,1,1,0,0,0,0,Clinical Psychologist
+6.8,0,0,0,0,1,0,1,0,0,0,0,0,1,1,1,0,0,0,Clinical Psychologist
+7.6,0,0,0,0,1,0,1,0,1,0,0,0,1,1,0,0,0,0,Clinical Psychologist
+7.5,0,0,0,0,1,0,1,0,1,0,1,0,0,1,1,0,1,0,Clinical Psychologist
+6.9,0,0,0,1,1,0,1,0,1,0,0,0,1,1,1,0,0,0,Clinical Psychologist
+7.6,0,0,1,0,1,0,1,0,1,0,0,0,1,1,1,0,0,1,Clinical Psychologist
+8.2,0,0,0,0,1,0,1,0,1,0,0,0,1,1,1,0,0,0,Clinical Psychologist
+6.1,0,0,0,0,1,0,1,0,1,0,1,0,0,1,1,1,0,0,Clinical Psychologist
+9.1,0,0,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,Clinical Psychologist
+6.4,0,0,1,0,1,0,1,0,1,0,0,0,1,1,0,0,0,1,Clinical Psychologist
+8.7,0,0,0,0,1,1,1,0,1,0,0,0,1,0,0,1,0,0,Counseling Psychologist
+6.4,0,0,0,0,1,0,1,0,1,0,0,0,1,0,0,0,0,0,Counseling Psychologist
+8.4,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Counseling Psychologist
+7.9,1,1,0,0,1,1,1,0,1,0,0,0,1,0,0,1,0,0,Counseling Psychologist
+9.4,1,0,0,0,1,0,1,0,1,0,0,0,1,1,1,1,0,0,Counseling Psychologist
+9.0,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,1,0,0,Counseling Psychologist
+8.4,1,0,0,0,1,0,1,0,1,0,0,1,1,0,1,1,0,0,Counseling Psychologist
+6.5,0,0,0,0,1,0,1,0,1,0,0,0,1,0,0,0,0,0,Counseling Psychologist
+7.8,0,0,0,0,1,0,1,0,1,0,0,0,1,0,0,1,0,0,Counseling Psychologist
+9.3,1,0,0,0,0,0,0,1,1,0,0,0,1,1,0,0,0,0,Counseling Psychologist
+6.5,1,0,0,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,Counseling Psychologist
+8.9,1,0,0,0,1,0,1,0,1,0,0,0,1,0,0,0,0,0,Counseling Psychologist
+8.1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,Counseling Psychologist
+8.3,1,0,1,0,1,0,1,0,1,0,0,0,1,0,0,1,0,0,Counseling Psychologist
+6.8,0,0,0,0,1,0,0,1,0,1,1,1,0,0,0,0,1,0,Organizational Psychologist (HR)
+7.4,0,0,0,0,1,0,0,1,0,1,1,1,0,0,0,0,1,0,Organizational Psychologist (HR)
+8.2,0,0,0,0,1,0,1,1,0,1,1,1,0,0,0,0,1,1,Organizational Psychologist (HR)
+7.5,0,0,0,1,1,0,0,1,0,1,0,1,0,0,0,0,1,0,Organizational Psychologist (HR)
+8.3,0,0,0,0,1,0,0,1,0,1,1,1,1,0,0,1,1,0,Organizational Psychologist (HR)
+7.5,0,0,0,0,1,0,0,1,0,1,1,1,0,0,0,0,1,1,Organizational Psychologist (HR)
+8.8,0,1,0,0,1,0,0,1,0,1,1,1,0,0,0,0,1,0,Organizational Psychologist (HR)
+7.2,0,0,0,0,1,0,0,0,1,1,1,1,0,0,0,0,1,0,Organizational Psychologist (HR)
+6.4,0,0,0,0,1,0,0,0,0,1,1,1,0,0,0,0,1,0,Organizational Psychologist (HR)
+8.8,0,1,0,0,1,0,0,1,0,1,1,1,0,0,0,1,1,0,Organizational Psychologist (HR)
+6.1,0,0,0,0,1,0,0,1,0,0,1,1,0,0,0,0,1,0,Organizational Psychologist (HR)
+7.8,0,0,0,0,1,0,0,0,0,1,1,1,0,0,1,0,1,0,Organizational Psychologist (HR)
+8.1,1,0,0,0,1,0,0,1,0,1,1,1,0,0,0,0,1,0,Organizational Psychologist (HR)
+6.6,0,0,0,0,1,0,0,1,0,1,1,1,1,0,0,0,1,0,Organizational Psychologist (HR)
+7.0,0,0,0,1,1,0,1,0,1,0,0,0,0,0,0,0,0,0,School Counselor
+8.0,0,1,0,0,1,0,1,1,1,0,1,0,0,0,0,0,0,1,School Counselor
+8.6,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0,0,0,1,School Counselor
+6.2,0,1,0,1,1,0,1,0,1,0,0,1,0,0,1,0,0,1,School Counselor
+7.4,0,0,0,1,1,0,1,0,1,0,0,0,0,1,0,0,0,1,School Counselor
+6.3,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,1,School Counselor
+7.1,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0,0,0,1,School Counselor
+6.1,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0,0,0,1,School Counselor
+6.7,1,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,School Counselor
+7.1,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0,0,0,1,School Counselor
+9.4,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0,0,0,1,School Counselor
+8.7,1,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,School Counselor
+9.0,1,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,1,School Counselor
+7.3,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,1,School Counselor
+9.0,1,0,1,1,1,1,1,1,0,0,0,0,0,0,1,0,0,0,Psychiatric Social Worker
+9.1,0,0,1,0,1,1,1,0,1,0,0,0,0,0,1,0,0,0,Psychiatric Social Worker
+9.1,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,Psychiatric Social Worker
+8.0,0,0,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,Psychiatric Social Worker
+9.7,0,0,0,0,1,1,1,0,1,0,0,0,0,1,1,0,0,0,Psychiatric Social Worker
+7.5,0,0,1,0,1,1,1,0,1,0,0,0,0,0,1,0,0,0,Psychiatric Social Worker
+9.6,0,0,1,0,1,0,1,1,1,0,1,0,0,0,1,0,0,0,Psychiatric Social Worker
+6.7,1,0,1,0,1,1,1,0,1,0,0,0,0,0,1,0,0,0,Psychiatric Social Worker
+9.3,0,0,1,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,Psychiatric Social Worker
+7.4,1,0,1,0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,Psychiatric Social Worker
+7.9,0,0,1,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,Psychiatric Social Worker
+7.4,0,1,0,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,Psychiatric Social Worker
+7.0,0,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,0,0,Psychiatric Social Worker
+9.1,0,0,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0,1,Psychiatric Social Worker
