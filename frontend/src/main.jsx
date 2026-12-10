@@ -2,8 +2,7 @@ import React, {useState, useEffect} from "react";
 import {createRoot} from "react-dom/client";
 import "./styles.css";
 
-const API = "http://127.0.0.1:5000/api";
-
+const API = "https://career-nova-ai-backend-e1d7.onrender.com/api";
 function App(){
   const [domains,setDomains] = useState([]);
   const [domainKey,setDomainKey] = useState(null);
